@@ -2,7 +2,7 @@
 
 import React, { useRef, useEffect } from 'react';
 import * as THREE from 'three';
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls';
+import { OrbitControls } from 'three-stdlib';
 import { buildProject } from '../../../src/app/buildFromSpec';
 import { materialLibrary } from '../../../src/materials/library';
 
